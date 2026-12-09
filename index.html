@@ -1,0 +1,865 @@
+
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Ayabonga Ngwabe | Entrepreneur, Founder & Business Builder</title>
+
+<meta name="description" content="Discover Ayabonga Ngwabe, a South African entrepreneur and founder from Durban. Explore his business ventures, ideas, professional journey and projects.">
+
+<meta name="author" content="Ayabonga Ngwabe">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#10100F">
+<link rel="canonical" href="https://ayabonga399.github.io/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ayabonga Ngwabe | Entrepreneur & Founder">
+<meta property="og:description" content="Building ideas. Creating opportunities. Moving forward.">
+<meta property="og:url" content="https://ayabonga399.github.io/">
+
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"Person",
+ "name":"Ayabonga Ngwabe",
+ "alternateName":"Ayabonga Blessing Ngwabe",
+ "url":"https://ayabonga399.github.io/",
+ "email":"ayabongablessingngwabe@gmail.com",
+ "telephone":"+27786521139",
+ "jobTitle":"Entrepreneur and Founder",
+ "address":{
+   "@type":"PostalAddress",
+   "addressLocality":"Durban",
+   "addressRegion":"KwaZulu-Natal",
+   "addressCountry":"ZA"
+ },
+ "sameAs":["https://www.tiktok.com/@meyiwa"]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+ --bg:#10100F;
+ --surface:#191916;
+ --gold:#C6A779;
+ --gold-light:#E3CAA1;
+ --white:#F5F1E9;
+ --muted:#A5A198;
+ --line:rgba(255,255,255,.12);
+}
+
+* {
+ box-sizing:border-box;
+ margin:0;
+ padding:0;
+}
+
+html {scroll-behavior:smooth;}
+
+body {
+ background:var(--bg);
+ color:var(--white);
+ font-family:'DM Sans',sans-serif;
+ overflow-x:hidden;
+}
+
+a {text-decoration:none;color:inherit;}
+
+::selection {
+ background:var(--gold);
+ color:#10100F;
+}
+
+/* ANIMATED BACKGROUND */
+
+.ambient {
+ position:fixed;
+ inset:0;
+ z-index:-2;
+ overflow:hidden;
+ pointer-events:none;
+ background:
+ radial-gradient(ellipse at 20% 20%,rgba(177,135,76,.12),transparent 45%),
+ radial-gradient(ellipse at 80% 70%,rgba(110,91,59,.10),transparent 45%),
+ #10100F;
+}
+
+.orb {
+ position:absolute;
+ width:400px;
+ height:400px;
+ border-radius:50%;
+ filter:blur(110px);
+ opacity:.20;
+ animation:float 18s ease-in-out infinite alternate;
+ background:#A9824D;
+}
+
+.orb.one {
+ top:5%;
+ left:-15%;
+}
+
+.orb.two {
+ right:-15%;
+ bottom:5%;
+ background:#8D7752;
+ animation-delay:-8s;
+}
+
+@keyframes float {
+ 0% {transform:translate(0,0) scale(1);}
+ 100% {transform:translate(120px,80px) scale(1.3);}
+}
+
+/* PARTICLES */
+
+#particles {
+ position:fixed;
+ inset:0;
+ z-index:-1;
+ width:100%;
+ height:100%;
+ pointer-events:none;
+ opacity:.55;
+}
+
+/* NAVIGATION */
+
+header {
+ position:sticky;
+ top:0;
+ z-index:20;
+ height:82px;
+ padding:0 8%;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ background:rgba(16,16,15,.82);
+ backdrop-filter:blur(20px);
+ border-bottom:1px solid var(--line);
+}
+
+.logo {
+ font-size:24px;
+ font-weight:800;
+ letter-spacing:-1.8px;
+}
+
+.logo span {color:var(--gold);}
+
+nav {
+ display:flex;
+ gap:34px;
+ align-items:center;
+}
+
+nav a {
+ font-size:11px;
+ letter-spacing:1.2px;
+ color:#C1BDB5;
+ transition:.3s;
+}
+
+nav a:hover {color:var(--gold);}
+
+.nav-contact {
+ border:1px solid rgba(198,167,121,.6);
+ padding:12px 19px;
+}
+
+.menu {
+ display:none;
+ border:0;
+ background:none;
+ color:white;
+ font-size:25px;
+}
+
+/* HERO */
+
+.hero {
+ min-height:760px;
+ padding:45px 9% 55px;
+ display:flex;
+ flex-direction:column;
+ justify-content:space-between;
+ position:relative;
+}
+
+.hero-top,.hero-bottom {
+ display:flex;
+ justify-content:space-between;
+ color:#8D8980;
+ font:10px 'DM Mono',monospace;
+ letter-spacing:1.6px;
+}
+
+.hero-main {
+ padding:100px 0;
+ max-width:1050px;
+}
+
+.eyebrow {
+ color:var(--gold);
+ font:10px 'DM Mono',monospace;
+ letter-spacing:2.5px;
+ margin-bottom:30px;
+}
+
+.hero h1 {
+ font-size:clamp(65px,10.5vw,138px);
+ line-height:.96;
+ letter-spacing:-7px;
+ font-weight:500;
+}
+
+.hero h1 em {
+ color:var(--gold-light);
+ font-family:'Playfair Display',serif;
+ font-weight:500;
+}
+
+.hero-description {
+ max-width:540px;
+ color:#AAA69D;
+ font-size:17px;
+ line-height:1.9;
+ margin:32px 0;
+}
+
+.gold-button {
+ display:inline-flex;
+ align-items:center;
+ gap:20px;
+ padding:17px 23px;
+ background:var(--gold);
+ color:#15130F;
+ font-size:11px;
+ font-weight:700;
+ letter-spacing:1px;
+ transition:.3s;
+}
+
+.gold-button:hover {
+ background:var(--gold-light);
+ transform:translateY(-3px);
+}
+
+.text-link {
+ display:inline-block;
+ margin-left:25px;
+ font-size:11px;
+ letter-spacing:1px;
+ color:#CCC5B8;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+ padding:115px 9%;
+ border-top:1px solid var(--line);
+}
+
+.section-label {
+ font:10px 'DM Mono',monospace;
+ color:var(--gold);
+ letter-spacing:2px;
+ margin-bottom:35px;
+}
+
+.section-heading {
+ font-size:clamp(43px,6.5vw,78px);
+ letter-spacing:-3px;
+ line-height:1.1;
+ font-weight:500;
+ margin-bottom:35px;
+}
+
+.section-heading em {
+ color:var(--gold-light);
+ font-family:'Playfair Display',serif;
+ font-weight:500;
+}
+
+.body-copy {
+ max-width:720px;
+ color:var(--muted);
+ font-size:15px;
+ line-height:2;
+}
+
+/* ABOUT */
+
+.about-grid {
+ display:grid;
+ grid-template-columns:1.2fr .8fr;
+ gap:90px;
+ align-items:start;
+}
+
+.about-side {
+ border-left:1px solid var(--gold);
+ padding-left:28px;
+ margin-top:20px;
+}
+
+.about-side p {
+ color:#AAA69D;
+ font-size:13px;
+ line-height:2;
+ margin-bottom:25px;
+}
+
+.about-side strong {
+ color:var(--gold-light);
+ font-size:12px;
+ letter-spacing:1px;
+}
+
+/* PROJECTS */
+
+.projects {
+ background:rgba(255,255,255,.025);
+}
+
+.project-intro {
+ display:flex;
+ justify-content:space-between;
+ align-items:end;
+ gap:30px;
+ margin-bottom:55px;
+}
+
+.project-card {
+ display:grid;
+ grid-template-columns:90px 1fr 40px;
+ gap:25px;
+ padding:35px 0;
+ border-top:1px solid var(--line);
+ transition:.3s;
+}
+
+.project-card:last-child {
+ border-bottom:1px solid var(--line);
+}
+
+.project-card:hover {
+ padding-left:12px;
+ border-color:var(--gold);
+}
+
+.project-no {
+ color:var(--gold);
+ font:11px 'DM Mono',monospace;
+ padding-top:8px;
+}
+
+.project-card h3 {
+ font-size:clamp(27px,4vw,43px);
+ font-weight:500;
+ letter-spacing:-1.5px;
+ margin-bottom:15px;
+}
+
+.project-card p {
+ max-width:650px;
+ color:var(--muted);
+ font-size:14px;
+ line-height:1.9;
+}
+
+.project-type {
+ color:var(--gold);
+ font:9px 'DM Mono',monospace;
+ letter-spacing:1.5px;
+ margin-top:20px;
+ display:block;
+}
+
+.project-arrow {
+ color:var(--gold);
+ font-size:23px;
+}
+
+/* PHILOSOPHY */
+
+.principles {
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:30px;
+ margin-top:65px;
+}
+
+.principle {
+ padding-top:25px;
+ border-top:1px solid var(--line);
+}
+
+.principle-no {
+ font:11px 'DM Mono',monospace;
+ color:var(--gold);
+}
+
+.principle h3 {
+ font-size:21px;
+ font-weight:500;
+ margin:25px 0 14px;
+}
+
+.principle p {
+ color:var(--muted);
+ font-size:13px;
+ line-height:1.9;
+}
+
+/* CONTACT */
+
+.contact {
+ background:
+ radial-gradient(ellipse at 80% 50%,rgba(198,167,121,.12),transparent 50%);
+}
+
+.contact-grid {
+ display:flex;
+ justify-content:space-between;
+ gap:50px;
+ align-items:end;
+ flex-wrap:wrap;
+}
+
+.contact-details {
+ display:flex;
+ flex-direction:column;
+ gap:16px;
+ margin-top:35px;
+}
+
+.contact-details a {
+ font-size:14px;
+ color:#D3CFC7;
+ transition:.3s;
+}
+
+.contact-details a:hover {color:var(--gold);}
+
+.contact-details span {
+ color:var(--gold);
+ margin-right:12px;
+}
+
+.social {
+ display:flex;
+ gap:15px;
+ margin-top:32px;
+}
+
+.social a {
+ border:1px solid var(--line);
+ padding:13px 20px;
+ font:10px 'DM Mono',monospace;
+ letter-spacing:1px;
+ transition:.3s;
+}
+
+.social a:hover {
+ border-color:var(--gold);
+ color:var(--gold);
+}
+
+/* FOOTER */
+
+footer {
+ border-top:1px solid var(--line);
+ padding:35px 9%;
+ display:flex;
+ justify-content:space-between;
+ flex-wrap:wrap;
+ gap:20px;
+ color:#817D74;
+ font:9px 'DM Mono',monospace;
+ letter-spacing:1.3px;
+}
+
+/* REVEAL ANIMATION */
+
+.reveal {
+ opacity:0;
+ transform:translateY(25px);
+ transition:opacity .9s ease,transform .9s ease;
+}
+
+.reveal.visible {
+ opacity:1;
+ transform:translateY(0);
+}
+
+/* MOBILE */
+
+@media(max-width:750px) {
+
+ header {
+  height:70px;
+  padding:0 6%;
+ }
+
+ .menu {display:block;}
+
+ nav {
+  display:none;
+  position:absolute;
+  top:70px;
+  left:0;
+  right:0;
+  padding:30px;
+  background:#171714;
+  flex-direction:column;
+  align-items:flex-start;
+ }
+
+ nav.open {display:flex;}
+
+ .hero {
+  min-height:680px;
+  padding:35px 6%;
+ }
+
+ .hero-main {padding:90px 0;}
+
+ .hero h1 {
+  font-size:clamp(59px,12vw,95px);
+  letter-spacing:-4px;
+ }
+
+ .hero-description {font-size:15px;}
+
+ .hero-bottom {gap:15px;}
+
+ section {padding:85px 6%;}
+
+ .about-grid {
+  grid-template-columns:1fr;
+  gap:35px;
+ }
+
+ .about-side {margin-top:0;}
+
+ .project-intro {
+  display:block;
+ }
+
+ .project-card {
+  grid-template-columns:35px 1fr 20px;
+  gap:12px;
+  padding:30px 0;
+ }
+
+ .principles {
+  grid-template-columns:1fr;
+  gap:35px;
+ }
+
+ footer {padding:30px 6%;}
+
+ .text-link {margin-left:14px;}
+}
+
+@media(prefers-reduced-motion:reduce) {
+ *,*::before,*::after {
+  animation-duration:.01ms!important;
+  transition-duration:.01ms!important;
+  scroll-behavior:auto!important;
+ }
+ .reveal {opacity:1;transform:none;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="ambient">
+ <div class="orb one"></div>
+ <div class="orb two"></div>
+</div>
+
+<canvas id="particles"></canvas>
+
+<header>
+ <a class="logo" href="#home">AN<span>.</span></a>
+
+ <button class="menu" aria-label="Toggle navigation"
+ onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+
+ <nav>
+  <a href="#about">ABOUT</a>
+  <a href="#ventures">VENTURES</a>
+  <a href="#approach">APPROACH</a>
+  <a class="nav-contact" href="#contact">LET'S CONNECT ↗</a>
+ </nav>
+</header>
+
+<main>
+
+<div class="hero" id="home">
+
+ <div class="hero-top">
+  <span>INDEPENDENT THINKER / ENTREPRENEUR</span>
+  <span>DURBAN, SOUTH AFRICA</span>
+ </div>
+
+ <div class="hero-main reveal">
+  <p class="eyebrow">WELCOME TO MY WORLD</p>
+
+  <h1>Ayabonga<br><em>Ngwabe.</em></h1>
+
+  <p class="hero-description">
+   Entrepreneur. Founder. Driven by ideas and the possibilities of what can be built.
+  </p>
+
+  <a href="#about" class="gold-button">DISCOVER MY STORY <span>↘</span></a>
+  <a href="#ventures" class="text-link">EXPLORE VENTURES ↗</a>
+ </div>
+
+ <div class="hero-bottom">
+  <span>IDEAS INTO MOTION.</span>
+  <span>PERSONAL PROFILE / 2026</span>
+ </div>
+
+</div>
+
+<section id="about">
+
+ <p class="section-label">01 / THE PERSON</p>
+
+ <div class="about-grid">
+
+  <div class="reveal">
+   <h2 class="section-heading">
+    Ambition meets<br><em>opportunity.</em>
+   </h2>
+
+   <p class="body-copy">
+    My name is Ayabonga Ngwabe, also known as Ayabonga Blessing Ngwabe. I am a South African entrepreneur and founder from Durban, with a growing interest in business, technology, innovation and building meaningful ventures.
+    <br><br>
+    I am interested in identifying opportunities, exploring unconventional ideas and creating practical solutions to everyday challenges.
+    <br><br>
+    This platform represents my journey, the ideas I pursue and the work I hope to bring into the world.
+   </p>
+  </div>
+
+  <div class="about-side reveal">
+   <strong>MY OUTLOOK</strong>
+   <p>
+    I believe meaningful progress comes from curiosity, consistency, learning and the courage to turn ideas into action.
+   </p>
+
+   <strong>BASED IN</strong>
+   <p>Durban, KwaZulu-Natal<br>South Africa</p>
+
+   <strong>AREAS OF INTEREST</strong>
+   <p>Entrepreneurship<br>Business Development<br>Technology & Innovation<br>Digital Platforms</p>
+  </div>
+
+ </div>
+</section>
+
+<section class="projects" id="ventures">
+
+ <p class="section-label">02 / SELECTED VENTURES</p>
+
+ <div class="project-intro">
+  <div>
+   <h2 class="section-heading">
+    Ideas with<br><em>ambition.</em>
+   </h2>
+   <p class="body-copy">
+    Selected ventures and projects that reflect my entrepreneurial interests.
+   </p>
+  </div>
+ </div>
+
+ <article class="project-card reveal">
+  <span class="project-no">01</span>
+  <div>
+   <h3>LAMA</h3>
+   <p>
+    A South African fashion marketplace bringing independent local clothing and fashion brands together in one platform, alongside LAMA's own proprietary clothing brand. Built around making local fashion more accessible and discoverable.
+   </p>
+   <span class="project-type">FASHION / E-COMMERCE / MARKETPLACE</span>
+  </div>
+  <span class="project-arrow">↗</span>
+ </article>
+
+ <article class="project-card reveal">
+  <span class="project-no">02</span>
+  <div>
+   <h3>Qualify SA</h3>
+   <p>
+    An education-focused digital concept designed to help South African matric learners explore study opportunities, understand admission requirements and discover possible academic pathways.
+   </p>
+   <span class="project-type">EDUCATION / DIGITAL INNOVATION</span>
+  </div>
+  <span class="project-arrow">↗</span>
+ </article>
+
+</section>
+
+<section id="approach">
+
+ <p class="section-label">03 / THE PHILOSOPHY</p>
+
+ <h2 class="section-heading">
+  A mindset built<br>around <em>progress.</em>
+ </h2>
+
+ <p class="body-copy">
+  The journey of building something meaningful is never linear. I value the process as much as the destination.
+ </p>
+
+ <div class="principles">
+
+  <div class="principle reveal">
+   <span class="principle-no">01 / CURIOSITY</span>
+   <h3>Think beyond limits.</h3>
+   <p>
+    Explore new perspectives, question assumptions and remain open to opportunities.
+   </p>
+  </div>
+
+  <div class="principle reveal">
+   <span class="principle-no">02 / INNOVATION</span>
+   <h3>Find better ways.</h3>
+   <p>
+    Approach everyday challenges with creativity and a willingness to experiment.
+   </p>
+  </div>
+
+  <div class="principle reveal">
+   <span class="principle-no">03 / EXECUTION</span>
+   <h3>Turn ideas into action.</h3>
+   <p>
+    Build, learn, adapt and keep moving forward with purpose.
+   </p>
+  </div>
+
+ </div>
+</section>
+
+<section class="contact" id="contact">
+
+ <p class="section-label">04 / CONTACT</p>
+
+ <div class="contact-grid">
+
+  <div>
+   <h2 class="section-heading">
+    Let's create<br>something <em>meaningful.</em>
+   </h2>
+
+   <p class="body-copy">
+    For professional opportunities, business enquiries, partnerships and collaborations, I welcome the conversation.
+   </p>
+
+   <div class="contact-details">
+    <a href="mailto:ayabongablessingngwabe@gmail.com">
+     <span>↗</span> ayabongablessingngwabe@gmail.com
+    </a>
+
+    <a href="tel:+27786521139">
+     <span>↗</span> +27 78 652 1139
+    </a>
+   </div>
+
+   <div class="social">
+    <a href="https://www.tiktok.com/@meyiwa" target="_blank" rel="noopener noreferrer">TIKTOK ↗</a>
+    <a href="mailto:ayabongablessingngwabe@gmail.com">EMAIL ↗</a>
+   </div>
+  </div>
+
+ </div>
+
+</section>
+
+</main>
+
+<footer>
+ <span>AN. / AYABONGA NGWABE</span>
+ <span>DURBAN · SOUTH AFRICA</span>
+ <span>© <span id="year"></span> ALL RIGHTS RESERVED</span>
+</footer>
+
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+
+/* MOBILE NAVIGATION */
+document.querySelectorAll('nav a').forEach(link=>{
+ link.addEventListener('click',()=>{
+  document.querySelector('nav').classList.remove('open');
+ });
+});
+
+/* SCROLL REVEAL */
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add('visible');
+   observer.unobserve(entry.target);
+  }
+ });
+},{threshold:.12});
+
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+/* SUBTLE ANIMATED GOLD PARTICLES */
+const canvas=document.getElementById('particles');
+const ctx=canvas.getContext('2d');
+let particles=[];
+let width,height;
+
+function resize(){
+ width=canvas.width=window.innerWidth;
+ height=canvas.height=window.innerHeight;
+ particles=Array.from({length:Math.min(45,Math.floor(width/22))},()=>({
+  x:Math.random()*width,
+  y:Math.random()*height,
+  r:Math.random()*1.5+.4,
+  speed:Math.random()*.22+.08,
+  alpha:Math.random()*.4+.1
+ }));
+}
+
+function animate(){
+ ctx.clearRect(0,0,width,height);
+
+ particles.forEach(p=>{
+  p.y-=p.speed;
+  if(p.y<0){
+   p.y=height;
+   p.x=Math.random()*width;
+  }
+
+  ctx.beginPath();
+  ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+  ctx.fillStyle=`rgba(210,174,117,${p.alpha})`;
+  ctx.fill();
+ });
+
+ requestAnimationFrame(animate);
+}
+
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+ resize();
+ animate();
+ window.addEventListener('resize',resize);
+}
+</script>
+
+</body>
+</html>
