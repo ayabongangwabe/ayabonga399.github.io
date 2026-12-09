@@ -6,9 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>Ayabonga Ngwabe | Entrepreneur, Founder & Business Builder</title>
-
-<meta name="description" content="Discover Ayabonga Ngwabe, a South African entrepreneur and founder from Durban. Explore his business ventures, ideas, professional journey and projects.">
-
+<meta name="description" content="Discover Ayabonga Ngwabe, a South African entrepreneur from Durban. Explore his story, gallery, ventures and professional journey.">
 <meta name="author" content="Ayabonga Ngwabe">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#10100F">
@@ -19,29 +17,8 @@
 <meta property="og:description" content="Building ideas. Creating opportunities. Moving forward.">
 <meta property="og:url" content="https://ayabonga399.github.io/">
 
-<script type="application/ld+json">
-{
- "@context":"https://schema.org",
- "@type":"Person",
- "name":"Ayabonga Ngwabe",
- "alternateName":"Ayabonga Blessing Ngwabe",
- "url":"https://ayabonga399.github.io/",
- "email":"ayabongablessingngwabe@gmail.com",
- "telephone":"+27786521139",
- "jobTitle":"Entrepreneur and Founder",
- "address":{
-   "@type":"PostalAddress",
-   "addressLocality":"Durban",
-   "addressRegion":"KwaZulu-Natal",
-   "addressCountry":"ZA"
- },
- "sameAs":["https://www.tiktok.com/@meyiwa"]
-}
-</script>
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 
 <style>
@@ -77,7 +54,7 @@ a {text-decoration:none;color:inherit;}
  color:#10100F;
 }
 
-/* ANIMATED BACKGROUND */
+/* BACKGROUND */
 
 .ambient {
  position:fixed;
@@ -102,10 +79,7 @@ a {text-decoration:none;color:inherit;}
  background:#A9824D;
 }
 
-.orb.one {
- top:5%;
- left:-15%;
-}
+.orb.one {top:5%;left:-15%;}
 
 .orb.two {
  right:-15%;
@@ -118,8 +92,6 @@ a {text-decoration:none;color:inherit;}
  0% {transform:translate(0,0) scale(1);}
  100% {transform:translate(120px,80px) scale(1.3);}
 }
-
-/* PARTICLES */
 
 #particles {
  position:fixed;
@@ -137,12 +109,12 @@ header {
  position:sticky;
  top:0;
  z-index:20;
- height:82px;
+ min-height:82px;
  padding:0 8%;
  display:flex;
  align-items:center;
  justify-content:space-between;
- background:rgba(16,16,15,.82);
+ background:rgba(16,16,15,.88);
  backdrop-filter:blur(20px);
  border-bottom:1px solid var(--line);
 }
@@ -157,12 +129,12 @@ header {
 
 nav {
  display:flex;
- gap:34px;
+ gap:27px;
  align-items:center;
 }
 
 nav a {
- font-size:11px;
+ font-size:10px;
  letter-spacing:1.2px;
  color:#C1BDB5;
  transition:.3s;
@@ -172,7 +144,7 @@ nav a:hover {color:var(--gold);}
 
 .nav-contact {
  border:1px solid rgba(198,167,121,.6);
- padding:12px 19px;
+ padding:12px 16px;
 }
 
 .menu {
@@ -181,6 +153,7 @@ nav a:hover {color:var(--gold);}
  background:none;
  color:white;
  font-size:25px;
+ cursor:pointer;
 }
 
 /* HERO */
@@ -197,6 +170,7 @@ nav a:hover {color:var(--gold);}
 .hero-top,.hero-bottom {
  display:flex;
  justify-content:space-between;
+ gap:15px;
  color:#8D8980;
  font:10px 'DM Mono',monospace;
  letter-spacing:1.6px;
@@ -261,7 +235,7 @@ nav a:hover {color:var(--gold);}
  color:#CCC5B8;
 }
 
-/* GENERAL SECTIONS */
+/* SECTIONS */
 
 section {
  padding:115px 9%;
@@ -296,7 +270,7 @@ section {
  line-height:2;
 }
 
-/* ABOUT */
+/* MY STORY */
 
 .about-grid {
  display:grid;
@@ -324,7 +298,99 @@ section {
  letter-spacing:1px;
 }
 
-/* PROJECTS */
+/* GALLERY */
+
+.gallery-intro {
+ max-width:700px;
+ margin-bottom:50px;
+}
+
+.gallery-grid {
+ display:grid;
+ grid-template-columns:repeat(3,minmax(0,1fr));
+ gap:22px;
+}
+
+.gallery-item {
+ min-width:0;
+}
+
+.gallery-photo {
+ aspect-ratio:4/5;
+ width:100%;
+ position:relative;
+ overflow:hidden;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ flex-direction:column;
+ gap:15px;
+ background:
+ radial-gradient(ellipse at 50% 40%,rgba(198,167,121,.18),transparent 65%),
+ #191916;
+ border:1px solid var(--line);
+ transition:.4s;
+}
+
+.gallery-photo:hover {
+ border-color:var(--gold);
+ transform:translateY(-5px);
+}
+
+.gallery-photo img {
+ position:absolute;
+ inset:0;
+ width:100%;
+ height:100%;
+ object-fit:cover;
+ transition:transform .6s;
+}
+
+.gallery-photo:hover img {
+ transform:scale(1.04);
+}
+
+.gallery-placeholder-number {
+ font:11px 'DM Mono',monospace;
+ color:var(--gold);
+}
+
+.gallery-placeholder-title {
+ font-size:12px;
+ letter-spacing:2px;
+ color:var(--white);
+}
+
+.gallery-placeholder-sub {
+ font:9px 'DM Mono',monospace;
+ color:var(--muted);
+ letter-spacing:1px;
+}
+
+.gallery-caption {
+ display:flex;
+ justify-content:space-between;
+ flex-wrap:wrap;
+ gap:10px;
+ padding:16px 0;
+ border-bottom:1px solid var(--line);
+ font:9px 'DM Mono',monospace;
+ letter-spacing:1px;
+ color:var(--muted);
+}
+
+.gallery-caption span:first-child {
+ color:var(--gold);
+}
+
+.gallery-note {
+ margin-top:35px;
+ color:#817D74;
+ font-size:12px;
+ line-height:1.8;
+}
+
+/* VENTURES */
 
 .projects {
  background:rgba(255,255,255,.025);
@@ -459,6 +525,7 @@ section {
  display:flex;
  gap:15px;
  margin-top:32px;
+ flex-wrap:wrap;
 }
 
 .social a {
@@ -488,7 +555,7 @@ footer {
  letter-spacing:1.3px;
 }
 
-/* REVEAL ANIMATION */
+/* ANIMATIONS */
 
 .reveal {
  opacity:0;
@@ -502,6 +569,12 @@ footer {
 }
 
 /* MOBILE */
+
+@media(max-width:900px) {
+ nav {gap:16px;}
+ nav a {font-size:9px;}
+ header {padding:0 5%;}
+}
 
 @media(max-width:750px) {
 
@@ -522,6 +595,7 @@ footer {
   background:#171714;
   flex-direction:column;
   align-items:flex-start;
+  gap:25px;
  }
 
  nav.open {display:flex;}
@@ -551,9 +625,14 @@ footer {
 
  .about-side {margin-top:0;}
 
- .project-intro {
-  display:block;
+ .gallery-grid {
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px;
  }
+
+ .gallery-caption {font-size:8px;}
+
+ .project-intro {display:block;}
 
  .project-card {
   grid-template-columns:35px 1fr 20px;
@@ -569,6 +648,12 @@ footer {
  footer {padding:30px 6%;}
 
  .text-link {margin-left:14px;}
+}
+
+@media(max-width:420px) {
+ .hero-top,.hero-bottom {font-size:8px;}
+ .gallery-grid {gap:10px;}
+ .gallery-placeholder-title {font-size:10px;}
 }
 
 @media(prefers-reduced-motion:reduce) {
@@ -598,7 +683,8 @@ footer {
  onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
 
  <nav>
-  <a href="#about">ABOUT</a>
+  <a href="#story">MY STORY</a>
+  <a href="#gallery">GALLERY</a>
   <a href="#ventures">VENTURES</a>
   <a href="#approach">APPROACH</a>
   <a class="nav-contact" href="#contact">LET'S CONNECT ↗</a>
@@ -606,6 +692,8 @@ footer {
 </header>
 
 <main>
+
+<!-- HERO -->
 
 <div class="hero" id="home">
 
@@ -623,7 +711,7 @@ footer {
    Entrepreneur. Founder. Driven by ideas and the possibilities of what can be built.
   </p>
 
-  <a href="#about" class="gold-button">DISCOVER MY STORY <span>↘</span></a>
+  <a href="#story" class="gold-button">DISCOVER MY STORY <span>↘</span></a>
   <a href="#ventures" class="text-link">EXPLORE VENTURES ↗</a>
  </div>
 
@@ -634,45 +722,142 @@ footer {
 
 </div>
 
-<section id="about">
+<!-- MY STORY -->
 
- <p class="section-label">01 / THE PERSON</p>
+<section id="story">
+
+ <p class="section-label">01 / MY STORY</p>
 
  <div class="about-grid">
 
   <div class="reveal">
+
    <h2 class="section-heading">
-    Ambition meets<br><em>opportunity.</em>
+    More than a name.<br>
+    <em>A journey.</em>
    </h2>
 
    <p class="body-copy">
-    My name is Ayabonga Ngwabe, also known as Ayabonga Blessing Ngwabe. I am a South African entrepreneur and founder from Durban, with a growing interest in business, technology, innovation and building meaningful ventures.
+    My name is Ayabonga Ngwabe, also known as Ayabonga Blessing Ngwabe. I am a young South African from Durban, driven by ambition, curiosity and the desire to build a meaningful future.
+
     <br><br>
-    I am interested in identifying opportunities, exploring unconventional ideas and creating practical solutions to everyday challenges.
+
+    My journey is still unfolding. Through my educational experience at Nelson Mandela University, I continue to develop my knowledge, discover new interests and challenge myself to think beyond what is immediately possible.
+
     <br><br>
-    This platform represents my journey, the ideas I pursue and the work I hope to bring into the world.
+
+    I have a strong interest in entrepreneurship, business development, technology and innovation. I enjoy exploring ideas, identifying opportunities and imagining practical solutions to everyday challenges.
+
+    <br><br>
+
+    But beyond business and professional ambitions, I am someone who believes in personal growth. I understand that success is not built overnight. It takes patience, discipline, resilience and the willingness to keep learning.
+
+    <br><br>
+
+    I don't have every part of my future figured out, and I don't pretend to. I am simply committed to becoming better, creating opportunities and making something meaningful out of the opportunities I encounter.
+
+    <br><br>
+
+    This website is a reflection of that journey. The person I am today, the ambitions I carry and the person I am working towards becoming.
    </p>
+
   </div>
 
   <div class="about-side reveal">
-   <strong>MY OUTLOOK</strong>
-   <p>
-    I believe meaningful progress comes from curiosity, consistency, learning and the courage to turn ideas into action.
-   </p>
 
-   <strong>BASED IN</strong>
+   <strong>MY ROOTS</strong>
    <p>Durban, KwaZulu-Natal<br>South Africa</p>
 
-   <strong>AREAS OF INTEREST</strong>
-   <p>Entrepreneurship<br>Business Development<br>Technology & Innovation<br>Digital Platforms</p>
+   <strong>MY EDUCATION</strong>
+   <p>Nelson Mandela University<br>Business Studies</p>
+
+   <strong>MY INTERESTS</strong>
+   <p>
+    Entrepreneurship<br>
+    Business Development<br>
+    Technology & Innovation<br>
+    Creative Thinking<br>
+    Personal Development
+   </p>
+
+   <strong>MY BELIEF</strong>
+   <p>
+    Your beginning does not have to define your destination. Keep learning, keep building and keep moving.
+   </p>
+
   </div>
 
  </div>
 </section>
 
+<!-- GALLERY -->
+
+<section id="gallery">
+
+ <p class="section-label">02 / BEHIND THE NAME</p>
+
+ <div class="gallery-intro">
+  <h2 class="section-heading">
+   Moments that<br>
+   <em>tell my story.</em>
+  </h2>
+
+  <p class="body-copy">
+   A collection of memories, experiences and moments along my journey. Beyond the ambitions and projects, these are the moments that make the story personal.
+  </p>
+ </div>
+
+ <div class="gallery-grid">
+
+  <div class="gallery-item reveal">
+   <div class="gallery-photo">
+    <span class="gallery-placeholder-number">01</span>
+    <span class="gallery-placeholder-title">YOUR PHOTOGRAPH</span>
+    <span class="gallery-placeholder-sub">PERSONAL PORTRAIT</span>
+   </div>
+   <div class="gallery-caption">
+    <span>01 / PORTRAITS</span>
+    <span>ME, MYSELF & I</span>
+   </div>
+  </div>
+
+  <div class="gallery-item reveal">
+   <div class="gallery-photo">
+    <span class="gallery-placeholder-number">02</span>
+    <span class="gallery-placeholder-title">YOUR PHOTOGRAPH</span>
+    <span class="gallery-placeholder-sub">LIFESTYLE & MOMENTS</span>
+   </div>
+   <div class="gallery-caption">
+    <span>02 / LIFESTYLE</span>
+    <span>EVERYDAY LIFE</span>
+   </div>
+  </div>
+
+  <div class="gallery-item reveal">
+   <div class="gallery-photo">
+    <span class="gallery-placeholder-number">03</span>
+    <span class="gallery-placeholder-title">YOUR PHOTOGRAPH</span>
+    <span class="gallery-placeholder-sub">MY JOURNEY</span>
+   </div>
+   <div class="gallery-caption">
+    <span>03 / EXPERIENCES</span>
+    <span>THE JOURNEY</span>
+   </div>
+  </div>
+
+ </div>
+
+ <p class="gallery-note">
+  A visual diary of my journey. More moments and photographs will be added as the story continues.
+ </p>
+
+</section>
+
+<!-- VENTURES -->
+
 <section class="projects" id="ventures">
 
- <p class="section-label">02 / SELECTED VENTURES</p>
+ <p class="section-label">03 / SELECTED VENTURES</p>
 
  <div class="project-intro">
   <div>
@@ -711,9 +896,11 @@ footer {
 
 </section>
 
+<!-- APPROACH -->
+
 <section id="approach">
 
- <p class="section-label">03 / THE PHILOSOPHY</p>
+ <p class="section-label">04 / THE PHILOSOPHY</p>
 
  <h2 class="section-heading">
   A mindset built<br>around <em>progress.</em>
@@ -752,9 +939,11 @@ footer {
  </div>
 </section>
 
+<!-- CONTACT -->
+
 <section class="contact" id="contact">
 
- <p class="section-label">04 / CONTACT</p>
+ <p class="section-label">05 / CONTACT</p>
 
  <div class="contact-grid">
 
@@ -799,6 +988,7 @@ footer {
 document.getElementById('year').textContent=new Date().getFullYear();
 
 /* MOBILE NAVIGATION */
+
 document.querySelectorAll('nav a').forEach(link=>{
  link.addEventListener('click',()=>{
   document.querySelector('nav').classList.remove('open');
@@ -806,6 +996,7 @@ document.querySelectorAll('nav a').forEach(link=>{
 });
 
 /* SCROLL REVEAL */
+
 const observer=new IntersectionObserver(entries=>{
  entries.forEach(entry=>{
   if(entry.isIntersecting){
@@ -817,7 +1008,8 @@ const observer=new IntersectionObserver(entries=>{
 
 document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 
-/* SUBTLE ANIMATED GOLD PARTICLES */
+/* GOLD PARTICLES */
+
 const canvas=document.getElementById('particles');
 const ctx=canvas.getContext('2d');
 let particles=[];
@@ -826,7 +1018,10 @@ let width,height;
 function resize(){
  width=canvas.width=window.innerWidth;
  height=canvas.height=window.innerHeight;
- particles=Array.from({length:Math.min(45,Math.floor(width/22))},()=>({
+
+ particles=Array.from({
+  length:Math.min(45,Math.floor(width/22))
+ },()=>({
   x:Math.random()*width,
   y:Math.random()*height,
   r:Math.random()*1.5+.4,
@@ -840,6 +1035,7 @@ function animate(){
 
  particles.forEach(p=>{
   p.y-=p.speed;
+
   if(p.y<0){
    p.y=height;
    p.x=Math.random()*width;
